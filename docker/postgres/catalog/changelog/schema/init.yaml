@@ -1,0 +1,14 @@
+databaseChangeLog:
+  - changeSet:
+      id: init
+      author: i.berezutskiy
+      changes:
+        - sqlFile:
+            path: sql/init_goods.sql
+            relativeToChangelogFile: true
+        - sqlFile:
+            path: sql/init_categories.sql
+            relativeToChangelogFile: true
+        - sqlFile:
+            path: sql/init_goods_to_categories.sql
+            relativeToChangelogFile: true
